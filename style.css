@@ -1,0 +1,202 @@
+
+:root {
+    --black: #0B0B0C;
+    --blue: #093E78;
+    --lime: #A3E635;
+    --white: #FFFFFF;
+    --card: #17191D;
+    --grey: #A1A1AA;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: var(--black);
+    min-height: 100vh;
+    padding: 40px 15px;
+    color: var(--white);
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: var(--card);
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #292929;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+}
+
+h1 {
+    text-align: center;
+    color: var(--lime);
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--grey);
+    margin-bottom: 30px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #34383F;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #0B0B0C;
+    color: white;
+}
+
+input:focus {
+    outline: 2px solid var(--lime);
+}
+
+input::placeholder {
+    color: var(--grey);
+}
+
+#taskInput {
+    flex: 2;
+    min-width: 150px;
+}
+
+#taskDate {
+    flex: 1;
+    min-width: 140px;
+    color-scheme: dark;
+}
+
+button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    background: var(--blue);
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--lime);
+    color: var(--black);
+}
+
+.task-summary {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    background: #0B0B0C;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    border: 1px solid #34383F;
+}
+
+.task-summary div {
+    font-size: 14px;
+    color: var(--white);
+}
+
+.task-summary span {
+    color: var(--lime);
+    font-weight: bold;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: var(--lime);
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #0B0B0C;
+    border: 1px solid #34383F;
+    border-left: 4px solid var(--blue);
+    border-radius: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.task-info {
+    flex: 1;
+    min-width: 150px;
+}
+
+.task-info h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+    color: var(--white);
+}
+
+.task-info p {
+    font-size: 13px;
+    color: var(--grey);
+    margin-top: 5px;
+}
+
+.completed {
+    border-left-color: var(--lime);
+}
+
+.completed h3 {
+    text-decoration: line-through;
+    color: var(--grey);
+}
+
+.task-actions {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.edit-btn {
+    background: var(--blue);
+}
+
+.delete-btn {
+    background: #B42332;
+}
+
+.complete-btn {
+    background: #547A13;
+    color: white;
+}
+
+.empty {
+    text-align: center;
+    color: var(--grey);
+    padding: 25px;
+}
+
+@media(max-width: 500px) {
+    .container {
+        padding: 20px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section input,
+    .input-section button {
+        width: 100%;
+    }
+}
